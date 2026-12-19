@@ -10,6 +10,8 @@ A 5-level prompt injection challenge app. Craft adversarial prompts, bypass LLM 
 
 **Live:** https://you-shall-not-inject.netlify.app
 
+**Backend:** [ysni-backend](https://github.com/philsainbolt/ysni-backend) (Express + MongoDB API)
+
 ## Features
 
 - JWT authentication with signup/login and 401 auto-logout
